@@ -1,0 +1,171 @@
+const S = "/images/v4/homepage/stories";
+const C = "/images/v4/homepage/community";
+
+// Card tint per learner, sampled from each portrait (a glow and a base); the card blends between them.
+const TINT = {
+  1: ["rgb(27,31,48)", "rgb(10,12,18)"],
+  2: ["rgb(45,39,48)", "rgb(17,15,18)"],
+  3: ["rgb(48,44,46)", "rgb(18,16,17)"],
+  4: ["rgb(48,35,31)", "rgb(18,13,12)"],
+  5: ["rgb(48,34,27)", "rgb(18,13,10)"],
+  6: ["rgb(22,32,48)", "rgb(8,12,18)"],
+  7: ["rgb(23,31,48)", "rgb(9,12,18)"],
+  8: ["rgb(42,33,48)", "rgb(16,12,18)"],
+  9: ["rgb(48,39,38)", "rgb(18,14,14)"],
+  10: ["rgb(48,34,30)", "rgb(18,13,11)"],
+  11: ["rgb(48,35,38)", "rgb(18,13,14)"],
+  12: ["rgb(48,36,31)", "rgb(18,14,11)"],
+  13: ["rgb(48,26,26)", "rgb(18,10,10)"],
+  14: ["rgb(48,26,31)", "rgb(18,10,12)"],
+  15: ["rgb(48,33,28)", "rgb(18,12,11)"],
+  16: ["rgb(48,28,24)", "rgb(18,11,9)"],
+  17: ["rgb(48,35,32)", "rgb(18,13,12)"],
+};
+
+export const stories = {
+  eyebrow: "Don’t Take Our Word for It",
+  title: "Hear it From Our Learners",
+  sub: "Real stories from professionals who took the leap with Outskill.",
+  label: "Real stories",
+  groupLabel: "Learner stories",
+  advanceMs: 5000,
+  startIndex: 3,
+  learners: [
+    { name: "Chad Zaharko", quote: "I built AI MVP projects to demonstrate practical applications to my IT group.", role: "IT Project Manager", portrait: `${S}/nlt1.webp`, portraitFaceX: 0.50, portraitHairTop: 0.08 },
+    { name: "Mike Price", quote: "I am exploring building AI agents for small and medium-sized enterprises.", role: "IT Professional", portrait: `${S}/nlt2.webp`, portraitFaceX: 0.50, portraitHairTop: 0.08 },
+    { name: "Marie-Ange Le", quote: "I pitched and showcased my product after six months of learning AI.", role: "Data Scientist", portrait: `${S}/nlt3.webp`, portraitFaceX: 0.50, portraitHairTop: 0.08 },
+    { name: "Lutz Feldhege", quote: "I was nominated in Germany for an AI Power Award as a maker and shaper.", role: "AI Implementation Consultant", portrait: `${S}/nlt4.webp`, portraitFaceX: 0.50, portraitHairTop: 0.08 },
+    { name: "Felisa Zhang", quote: "I learned to build a web app and AI automations within six months.", role: "", portrait: `${S}/nlt5.webp`, portraitFaceX: 0.50, portraitHairTop: 0.08 },
+    { name: "Adelle Nothnagel", quote: "The program helped me grow into an AI generalist who can build and ship products end to end.", role: "Entrepreneur", portrait: `${S}/nlt6.webp`, portraitFaceX: 0.50, portraitHairTop: 0.08 },
+    { name: "Florian Willert", quote: "I leveled up from AI curious to an AI generalist.", role: "Investment Professional", portrait: `${S}/nlt7.webp`, portraitFaceX: 0.50, portraitHairTop: 0.08 },
+    { name: "Hossein Mehdipour", quote: "I joined to keep up with the growing AI skills gap, and now I'm building automations and apps to rethink talent engagement.", role: "Founder & CEO, AMIN", portrait: `${S}/nlt8.webp`, portraitFaceX: 0.50, portraitHairTop: 0.08 },
+    { name: "Erin Grimes", quote: "I went from having zero AI experience to creating a fully viable demo with my team.", role: "Co-Founder & CMO", portrait: `${S}/nlt9.webp`, portraitFaceX: 0.50, portraitHairTop: 0.08 },
+    { name: "Shino Babu", quote: "I built an MVP and landed an AI Specialist role in Germany.", role: "IT & AI Specialist, MainTea GmbH", portrait: `${S}/nlt10.webp`, portraitFaceX: 0.50, portraitHairTop: 0.10 },
+    { name: "Alan McCay", quote: "I became one of five ForHumanity-certified AI systems auditors.", role: "Cybersecurity Auditor of AI Systems", portrait: `${S}/nlt11.webp`, portraitFaceX: 0.48, portraitHairTop: 0.08 },
+    { name: "Yakub Ali Mohammed", quote: "I put AI into production for last-mile delivery in retail.", role: "Head of IT", portrait: `${S}/nlt12.webp`, portraitFaceX: 0.52, portraitHairTop: 0.06 },
+    { name: "Monil Dawda", quote: "I rebuilt my business around AI and launched a consumer product.", role: "Co-Founder & Managing Partner", portrait: `${S}/nlt13.webp`, portraitFaceX: 0.50, portraitHairTop: 0.08 },
+    { name: "Aditi Johri", quote: "My AI training demo won a paid project with Piramal Finance.", role: "AI Product Consultant, Resulex", portrait: `${S}/nlt14.webp`, portraitFaceX: 0.48, portraitHairTop: 0.10 },
+    { name: "Samrendra M. Kumar", quote: "I helped drive 40% company growth by integrating AI.", role: "", portrait: `${S}/nlt15.webp`, portraitFaceX: 0.50, portraitHairTop: 0.08 },
+    { name: "Abhishek Sharma", quote: "My AI prototype reduced assessments from 6–8 weeks to two.", role: "Senior Data Operations Specialist", portrait: `${S}/nlt16.webp`, portraitFaceX: 0.50, portraitHairTop: 0.08 },
+    { name: "Dustin Dummer", quote: "I started earning from property-tour videos made with AI avatars.", role: "", portrait: `${S}/nlt17.webp`, portraitFaceX: 0.50, portraitHairTop: 0.08 },
+  ].map((l, i) => ({ ...l, tint: TINT[i + 1] })),
+
+  videos: {
+    playLabel: (name) => `Play ${name}'s story`,
+    icon: `${S}/play.svg`,
+    items: [
+      { name: "Nathalie Ramanathansoa-frat", role: "Entrepreneur & executive advisor", thumbnail: "/images/v4/testimonials/videos/vt1.webp", videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/68a6c89319535c52efc46796/main.m3u8" },
+      { name: "Neha Bapna", role: "Marketing Operation expert", thumbnail: "/images/v4/testimonials/videos/vt2.webp", videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/68a6c8e50a8c57042d4ec064/main.m3u8" },
+      { name: "Caroline", role: "Entrepreneur", thumbnail: "/images/v4/testimonials/videos/vt3.webp", videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/68a6c8e519535c52efc46b0a/main.m3u8" },
+      { name: "Om Advani", role: "AI Driven Business Consultant", thumbnail: "/images/v4/testimonials/videos/vt4.webp", videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/698f10f2ea3f1b28845d0e7a/main.m3u8" },
+      { name: "George Yohannan", role: "Senior Product Manager", thumbnail: "/images/v4/testimonials/videos/vt5.webp", videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/698f10f2ea3f1b28845d0e70/main.m3u8" },
+      { name: "Pillar Lazzati", role: "Chief Marketing Officer", thumbnail: "/images/v4/testimonials/videos/vt6.webp", videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/698f10f2010c771aa5146131/main.m3u8" },
+      { name: "Rajelakshmi Mohan", role: "Leader Customer Delivery", thumbnail: "/images/v4/testimonials/videos/vt7.webp", videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/698f10f2010c771aa514612f/main.m3u8" },
+      { name: "Anant Gupta", role: "Engineer", thumbnail: "/images/v4/testimonials/videos/vt8.webp", videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/698f10f25b37057513b5fbe3/main.m3u8" },
+      { name: "Vinod Kumar", role: "Chief Strategy Officer", thumbnail: "/images/v4/testimonials/videos/vt9.webp", videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/698f10f25b37057513b5fbcd/main.m3u8" },
+      { name: "Praveen", role: "Entrepreneur", thumbnail: "/images/v4/testimonials/videos/vt10.webp", videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/698f10f25b37057513b5fbc9/main.m3u8" },
+      { name: "Anand Modi", role: "Customer Success Advocate", thumbnail: "/images/v4/testimonials/videos/vt11.webp", videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/698f10f2ea3f1b28845d0e57/main.m3u8" },
+      { name: "Prathibha Ramaprasad", role: "Marketing Strategist & Growth Manager", thumbnail: "/images/v4/testimonials/videos/vt12.webp", videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/698f10f2ea3f1b28845d0e5a/main.m3u8" },
+      { name: "Tamara Gordon", role: "Customer Success Manager", thumbnail: "/images/v4/testimonials/videos/vt13.webp", videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/698f10f2010c771aa5146115/main.m3u8" },
+      { name: "Veeraj Bissoonauth", role: "Management Consultant", thumbnail: "/images/v4/testimonials/videos/vt14.webp", videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/698f10f2010c771aa5146113/main.m3u8" },
+      { name: "Lutz Feldhege", role: "VP of Marketing", thumbnail: "/images/v4/testimonials/videos/vt15.webp", videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/698f10b2ea3f1b28845d0798/main.m3u8" },
+      { name: "Mihir Thakkar", role: "Entrepreneur", thumbnail: "/images/v4/testimonials/videos/vt16.webp", videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/698f10b2ea3f1b28845d079a/main.m3u8" },
+      { name: "Vijay Kotrappa", role: "Manager and Investment Committee", thumbnail: "/images/v4/testimonials/videos/vt17.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05611645faabbfced1cbe7/main.m3u8" },
+      { name: "Ritessh Bhhatia", role: "Founder & CEO", thumbnail: "/images/v4/testimonials/videos/vt18.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05611645faabbfced1cbe8/main.m3u8" },
+      { name: "Marie-Ange Le", role: "Data Science Manager & AI Lead", thumbnail: "/images/v4/testimonials/videos/vt19.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05611640b7e0a28e959a38/main.m3u8" },
+      { name: "Bhenaee Shivshanker", role: "Senior Manager Client Solutions", thumbnail: "/images/v4/testimonials/videos/vt20.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05611640b7e0a28e959a39/main.m3u8" },
+      { name: "Florian Willert", role: "Managing Director", thumbnail: "/images/v4/testimonials/videos/vt21.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05611645faabbfced1cbe9/main.m3u8" },
+      { name: "Mohammad Zubair Musba", role: "", thumbnail: "/images/v4/testimonials/videos/vt22.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05620045faabbfced1cf54/main.m3u8" },
+      { name: "Preetam Sirur", role: "Managing Partner", thumbnail: "/images/v4/testimonials/videos/vt23.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05620040b7e0a28e959dd4/main.m3u8" },
+      { name: "Mahesh Ramachandran", role: "Founder & Project Director", thumbnail: "/images/v4/testimonials/videos/vt24.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05620040b7e0a28e959dd5/main.m3u8" },
+      { name: "Chad Zaharko", role: "IT Project Manager", thumbnail: "/images/v4/testimonials/videos/vt25.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05635440b7e0a28e95a3c6/main.m3u8" },
+      { name: "Mike Price", role: "Enterprise Transformation & AI Consultant", thumbnail: "/images/v4/testimonials/videos/vt26.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05635440b7e0a28e95a3c8/main.m3u8" },
+      { name: "Vishakha Azim Premji", role: "", thumbnail: "/images/v4/testimonials/videos/vt27.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05635440b7e0a28e95a3c9/main.m3u8" },
+      { name: "Erin Grimes", role: "Co-Founder & CMO", thumbnail: "/images/v4/testimonials/videos/vt28.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05635445faabbfced1d4f0/main.m3u8" },
+      { name: "Adelle Nothnagel", role: "Business Owner", thumbnail: "/images/v4/testimonials/videos/vt29.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05635445faabbfced1d4ee/main.m3u8" },
+      { name: "Dipak K Dutta", role: "AI Automation Engineer", thumbnail: "/images/v4/testimonials/videos/vt30.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05635440b7e0a28e95a3c7/main.m3u8" },
+      { name: "Hossein Mehdipour", role: "Founder & CEO", thumbnail: "/images/v4/testimonials/videos/vt31.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05635445faabbfced1d4ef/main.m3u8" },
+      { name: "Felisa Zhang", role: "Founder & System Architect", thumbnail: "/images/v4/testimonials/videos/vt32.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05635440b7e0a28e95a3ca/main.m3u8" },
+      { name: "Ashish Thanawala", role: "", thumbnail: "/images/v4/testimonials/videos/vt33.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b0564b745faabbfced1db47/main.m3u8" },
+      { name: "Neha Agrawal", role: "Product Manager", thumbnail: "/images/v4/testimonials/videos/vt34.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b0564b745faabbfced1db46/main.m3u8" },
+      { name: "Nipun Verma", role: "Project Manager", thumbnail: "/images/v4/testimonials/videos/vt35.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b0564b745faabbfced1db48/main.m3u8" },
+      { name: "Akbarsha Nagoorkan", role: "Founder & CEO", thumbnail: "/images/v4/testimonials/videos/vt36.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b0564b740b7e0a28e95a88d/main.m3u8" },
+      { name: "Nikhil Surange", role: "AI Specialist", thumbnail: "/images/v4/testimonials/videos/vt37.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b0564b745faabbfced1db49/main.m3u8" },
+      { name: "Praful Thakkar", role: "Real Estate Consultant", thumbnail: "/images/v4/testimonials/videos/vt38.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05665345faabbfced1e708/main.m3u8" },
+      { name: "Smitha Prabhakar", role: "Wellbeing & Longevity Specialist", thumbnail: "/images/v4/testimonials/videos/vt39.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05665340b7e0a28e95b487/main.m3u8" },
+      { name: "Rashmi Chanduraj", role: "Founder & Principal AI Strategist", thumbnail: "/images/v4/testimonials/videos/vt40.webp", fade: true, videoUrl: "https://video.gumlet.io/625c467afd368ceff39e7175/6b05665345faabbfced1e709/main.m3u8" },
+    ],
+  },
+
+  community: {
+    eyebrow: "Dive into Our Community",
+    title: "Learn Online, Connect Offline",
+    sub: "Engage with other learners, alumni, and mentors and attend community sessions to learn from each other in our curated community.",
+    driftSpeed: 24,
+    mobile: {
+      viewMore: "View more",
+      tiles: [
+        { height: 481, alt: "AI quote poster at an Outskill event", layers: [{ src: `${C}/5705.jpg`, left: -1, top: -2, width: 327, height: 482, clip: true, crop: { left: "-0.36%", top: "-3.01%", width: "104.15%", height: "106.02%" } }] },
+        { height: 226, alt: "Video call on a large screen", layers: [{ src: `${C}/5706.jpg`, left: -1, top: 0, width: 342.982, height: 225.36, clip: true, crop: { left: "-33%", top: "-12.83%", width: "133.61%", height: "144.98%" } }] },
+        {
+          height: 216,
+          alt: "Two community members at a meet-up",
+          layers: [
+            { src: `${C}/5707.jpg`, left: -1, top: 0, width: 327.168, height: 215.336, clip: true, crop: { left: "-6.49%", top: "-3.01%", width: "112.98%", height: "106.11%" } },
+            { src: `${C}/5706.jpg`, left: -1, top: 0, width: 327.168, height: 215.336, clip: true, crop: { left: "-33%", top: "-12.83%", width: "133.61%", height: "144.98%" } },
+          ],
+        },
+        {
+          height: 465,
+          alt: "A speaker presenting at a community session",
+          layers: [
+            { src: `${C}/5710.jpg`, left: -1, top: -1, width: 329, height: 465, clip: true, crop: { left: "-31.72%", top: "-41.96%", width: "170.33%", height: "180.8%" } },
+          ],
+        },
+      ],
+      more: [
+        { height: 245, alt: "A fireside chat on stage at an Outskill event", src: `${C}/5709.jpg` },
+        { height: 245, alt: "Group photo at a Google Cloud meet-up", src: `${C}/5711.jpg` },
+        { height: 245, alt: "Community members at an event", src: `${C}/5712.jpg` },
+        { height: 245, alt: "A community session in progress", src: `${C}/5713.jpg` },
+      ],
+    },
+    columns: [
+      {
+        width: 262,
+        tiles: [
+          { height: 386, alt: "AI quote poster at an Outskill event", layers: [{ src: `${C}/5705.jpg`, left: -1, top: -1, width: 262, height: 386, clip: true, crop: { left: "-0.36%", top: "-3.01%", width: "104.15%", height: "106.02%" } }] },
+          { height: 181, alt: "Video call on a large screen", layers: [{ src: `${C}/5706.jpg`, left: 0, top: 0, width: 275, height: 181, clip: true, crop: { left: "-33%", top: "-12.83%", width: "133.61%", height: "144.98%" } }] },
+        ],
+      },
+      {
+        width: 275,
+        tiles: [
+          { height: 181, alt: "Two community members at a meet-up", layers: [{ src: `${C}/5707.jpg`, inset: "0", clip: true, crop: { left: "-6.49%", top: "-3.01%", width: "112.98%", height: "106.11%" } }] },
+          { height: 391, alt: "A speaker presenting at a community session", layers: [{ src: `${C}/5710.jpg`, inset: "0", clip: true, crop: { left: "-31.89%", top: "-41.95%", width: "171.27%", height: "180.73%" } }] },
+        ],
+      },
+      {
+        width: 546,
+        tiles: [
+          { height: 391, alt: "A fireside chat on stage at an Outskill event", layers: [{ src: `${C}/5709.jpg`, left: -1, top: -1, width: 589, height: 419, clip: true, crop: { left: "-53.31%", top: "-59.15%", width: "214.3%", height: "214.9%" } }] },
+          { height: 181, alt: "Group photo at a Google Cloud meet-up", layers: [{ src: `${C}/5711.jpg`, left: 0, top: 0, width: 549, height: 181, clip: true, crop: { left: "-9.32%", top: "-32.19%", width: "114.36%", height: "230.17%" } }] },
+        ],
+      },
+      {
+        width: 275,
+        tiles: [
+          { height: 391, alt: "A speaker at a session", layers: [{ src: `${C}/5710.jpg`, inset: "0", clip: true, crop: { left: "-31.89%", top: "-41.95%", width: "171.27%", height: "180.73%" } }] },
+          { height: 181, alt: "Community members at an event", layers: [{ src: `${C}/5712.jpg`, inset: "0", clip: true, crop: { left: "-32.06%", top: "-16.14%", width: "163.8%", height: "153.84%" } }] },
+        ],
+      },
+      {
+        width: 275,
+        tiles: [
+          { height: 181, alt: "Community members at an event", layers: [{ src: `${C}/5712.jpg`, inset: "0", clip: true, crop: { left: "-32.06%", top: "-16.14%", width: "163.8%", height: "153.84%" } }] },
+          { height: 391, alt: "A community session in progress", layers: [{ src: `${C}/5713.jpg`, inset: "0", clip: true, crop: { left: "-55.62%", top: "-0.15%", width: "248.14%", height: "116.52%" } }] },
+        ],
+      },
+    ],
+  },
+};

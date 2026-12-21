@@ -1,0 +1,2 @@
+import{j as s}from"./animation-vendor-Dzj83Sgp.js";import{N as r,B as o,d as t}from"./index-DX6eo2ZN.js";import{H as a,S as m,F as e,R as i}from"./Sticky-Cxp8uoSR.js";import{T as x}from"./Testimonials-EKtjm1iJ.js";import"./redux-vendor-VQ9Rf61K.js";import"./react-vendor-BKvgPU8a.js";import"./ui-vendor-R8iWJAhp.js";import"./video-vendor-B2Th0qJz.js";const R=()=>s.jsxs(s.Fragment,{children:[s.jsx(r,{}),s.jsx(a,{}),s.jsx(o,{}),s.jsx(x,{}),s.jsx(m,{}),s.jsx(e,{}),s.jsx(t,{}),s.jsx(i,{})]});export{R as default};
+//# sourceMappingURL=AccReferral-D924iM3a.js.map

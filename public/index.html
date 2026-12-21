@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/avif" href="/fav.avif" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" />
+    <meta
+      name="description"
+      content="Outskill helps you master AI with fellowships, workshops, and self-paced programs designed for professionals."
+    />
+
+    
+    <!-- Meta Domain Verification Tag -->
+    <meta name="facebook-domain-verification" content="kmtw09fhgrtofwjj79jp6nswpa2t2d" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600&display=swap"
+      />
+    </noscript>
+    <!-- PostHog: open the connection early (experiment flag + events) -->
+    <link rel="preconnect" href="https://us.i.posthog.com" crossorigin />
+    <link rel="preconnect" href="https://use.typekit.net" />
+    <link rel="preconnect" href="https://p.typekit.net" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://use.typekit.net/jqj3wyb.css"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link rel="stylesheet" href="https://use.typekit.net/jqj3wyb.css" />
+    </noscript>
+    <link
+      rel="preload"
+      as="image"
+      href="/home/newmbg.webp"
+      media="(max-width: 767px)"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="/home/bghome.webp"
+      media="(min-width: 768px)"
+      fetchpriority="high"
+    />
+    
+    <!-- Staging domain guard: disable analytics + noindex -->
+    <script>
+      (function() {
+        var STAGING_HOSTS = ["staging.outskill.com", "outskill-website.vercel.app", "localhost", "127.0.0.1"];
+        window.__isStaging = STAGING_HOSTS.indexOf(location.hostname) !== -1;
+        if (window.__isStaging) {
+          var meta = document.createElement("meta");
+          meta.name = "robots";
+          meta.content = "noindex,nofollow";
+          document.head.appendChild(meta);
+        }
+      })();
+    </script>
+
+    <!-- Google Tag Manager - Deferred loading for better performance -->
+    <script>
+      if (!window.__isStaging) {
+      // Initialize dataLayer immediately (non-blocking)
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+      
+      // Load GTM script after page becomes interactive (deferred)
+      if (document.readyState === 'complete') {
+        // Page already loaded, load immediately
+        (function(w,d,s,l,i){
+          var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),
+            dl=l!='dataLayer'?'&l='+l:'';
+          j.async=true;
+          j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+          f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-WSVXT2KW');
+      } else {
+        // Wait for page to be interactive before loading GTM
+        // Use requestIdleCallback for better main-thread performance
+        if (window.requestIdleCallback) {
+          window.requestIdleCallback(function() {
+            setTimeout(function() {
+              (function(w,d,s,l,i){
+                var f=d.getElementsByTagName(s)[0],
+                  j=d.createElement(s),
+                  dl=l!='dataLayer'?'&l='+l:'';
+                j.async=true;
+                j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+                f.parentNode.insertBefore(j,f);
+              })(window,document,'script','dataLayer','GTM-WSVXT2KW');
+            }, 4000); // Delay 4 seconds after idle - removes PostHog collector from critical path
+          }, { timeout: 5000 });
+        } else {
+          // Fallback for browsers without requestIdleCallback
+          window.addEventListener('load', function() {
+            setTimeout(function() {
+              (function(w,d,s,l,i){
+                var f=d.getElementsByTagName(s)[0],
+                  j=d.createElement(s),
+                  dl=l!='dataLayer'?'&l='+l:'';
+                j.async=true;
+                j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+                f.parentNode.insertBefore(j,f);
+              })(window,document,'script','dataLayer','GTM-WSVXT2KW');
+            }, 4000); // Delay 4 seconds after page load
+          });
+        }
+      }
+      } // end !window.__isStaging
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <!-- LinkedIn Insight Tag -->
+    <script type="text/javascript">
+      if (!window.__isStaging) {
+        _linkedin_partner_id = "10157972";
+        window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+        window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+        (function(l) {
+          if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
+          window.lintrk.q=[]}
+          var s = document.getElementsByTagName("script")[0];
+          var b = document.createElement("script");
+          b.type = "text/javascript"; b.async = true;
+          b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+          s.parentNode.insertBefore(b, s);
+        })(window.lintrk);
+      }
+    </script>
+    <!-- End LinkedIn Insight Tag -->
+
+    <!-- Microsoft Clarity -->
+    <script type="text/javascript">
+      if (!window.__isStaging) {
+        (function (c, l, a, r, i, t, y) {
+          c[a] =
+            c[a] ||
+            function () {
+              (c[a].q = c[a].q || []).push(arguments);
+            };
+          t = l.createElement(r);
+          t.async = 1;
+          t.src = "https://www.clarity.ms/tag/" + i;
+          y = l.getElementsByTagName(r)[0];
+          y.parentNode.insertBefore(t, y);
+        })(window, document, "clarity", "script", "wg2y1mzfyr");
+      }
+    </script>
+
+    <!-- Hotstar A/B Testing Routing Script -->
+    <!-- <script>
+      /**
+       * Fastest possible client-side 50/50 split + redirect
+       * WITHOUT putting PostHog API key in the page.
+       *
+       * Requirement: PostHog JS snippet must already be installed on the site.
+       * If posthog isn't loaded yet, we queue capture calls until it is.
+       */
+      (function () {
+        // --- config ---
+        var PATH_PREFIX = "/cricket";
+        var COOKIE_NAME = "ab_variant";
+        var COOKIE_MAX_AGE = 60 * 60 * 24 * 30; // 30 days
+        var REDIRECT_B = "https://applications.outskill.com/4597/18716";
+        var EVENT_NAME = "cricket_ab_decision";
+
+        // --- helpers ---
+        function getCookie(name) {
+          var m = document.cookie.match(new RegExp("(^|; )" + name + "=([^;]*)"));
+          return m ? decodeURIComponent(m[2]) : null;
+        }
+
+        function setCookie(name, value, maxAgeSeconds) {
+          document.cookie =
+            name + "=" + encodeURIComponent(value) +
+            "; Path=/" +
+            "; Max-Age=" + maxAgeSeconds +
+            "; SameSite=Lax" +
+            (location.protocol === "https:" ? "; Secure" : "");
+        }
+
+        // PostHog queue (works even before posthog.js finishes loading)
+        // - If posthog already exists, we use it.
+        // - If not, we create a stub queue compatible with their snippet behavior.
+        var ph = window.posthog;
+        if (!ph || typeof ph.capture !== "function") {
+          var q = [];
+          ph = window.posthog = window.posthog || {};
+          ph._q = ph._q || q;
+
+          ph.capture = function () {
+            (ph._q || q).push(["capture", arguments]);
+          };
+
+          // optional: let distinct_id be determined later by posthog.js
+          // ph.get_distinct_id intentionally not implemented in stub
+        }
+
+        // --- only run on intended path ---
+        if (!location.pathname.startsWith(PATH_PREFIX)) return;
+
+        // --- decide variant synchronously ---
+        var variant = getCookie(COOKIE_NAME);
+        var assignedNow = false;
+
+        if (!variant) {
+          variant = (Math.random() < 0.5) ? "A" : "B";
+          assignedNow = true;
+          setCookie(COOKIE_NAME, variant, COOKIE_MAX_AGE);
+        }
+
+        // --- capture decision (queued if posthog not ready) ---
+        ph.capture(EVENT_NAME, {
+          variant: variant,
+          assigned_now: assignedNow,
+          path: location.pathname,
+          href: location.href,
+          referrer: document.referrer || null
+        });
+
+        // --- redirect B as early as possible ---
+        if (variant === "B") {
+          var target = new URL(REDIRECT_B);
+          target.search = location.search; // preserve UTMs/query
+          location.replace(target.toString());
+        }
+      })();
+    </script> -->
+
+    <script type="module" crossorigin src="/assets/index-DX6eo2ZN.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/redux-vendor-VQ9Rf61K.js">
+    <link rel="modulepreload" crossorigin href="/assets/animation-vendor-Dzj83Sgp.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-vendor-BKvgPU8a.js">
+    <link rel="modulepreload" crossorigin href="/assets/ui-vendor-R8iWJAhp.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-BGGgYAR_.css">
+      <title>Solo Index by Outskill | 500 AI business playbooks</title>
+    <meta name="description" content="Find a focused AI business, test it with $1,000 and use AI to run the next step.">
+    <link rel="canonical" href="https://www.outskill.com/soloindex">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Outskill">
+    <meta property="og:url" content="https://www.outskill.com/soloindex">
+    <meta property="og:title" content="Solo Index by Outskill | 500 AI business playbooks">
+    <meta property="og:description" content="Find a focused AI business, test it with $1,000 and use AI to run the next step.">
+    <meta property="og:image" content="https://www.outskill.com/soloindex/solo-index-cover.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Solo Index by Outskill, the field guide to 500 AI business playbooks.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@outskill_com">
+    <meta name="twitter:title" content="Solo Index by Outskill | 500 AI business playbooks">
+    <meta name="twitter:description" content="Find a focused AI business, test it with $1,000 and use AI to run the next step.">
+    <meta name="twitter:image" content="https://www.outskill.com/soloindex/solo-index-cover.png">
+    <meta name="twitter:image:alt" content="Solo Index by Outskill, the field guide to 500 AI business playbooks.">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"Solo Index by Outskill | 500 AI business playbooks","description":"Find a focused AI business, test it with $1,000 and use AI to run the next step.","url":"https://www.outskill.com/soloindex","isPartOf":{"@id":"https://www.outskill.com/#website"}}]}</script>
+  </head>
+
+  <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-WSVXT2KW"
+        title="Google Tag Manager (noscript)"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <!-- LinkedIn Insight Tag (noscript fallback) -->
+    <noscript>
+      <img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=10157972&fmt=gif" />
+    </noscript>
+    <div id="root"></div>
+
+</body>
+</html>
